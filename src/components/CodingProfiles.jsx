@@ -13,7 +13,7 @@ const profiles = [
   {
     name: "LeetCode",
     username: "ashishs23",
-    rating: "Max Rating: 1628",
+    rating: "Max Rating: 1657",
     icon: <SiLeetcode />,
     color: "text-yellow-400",
     link: "https://leetcode.com/u/ashishs23/",
@@ -29,7 +29,7 @@ const profiles = [
   {
     name: "Codeforces",
     username: "ashishs07",
-    rating: "Max Rating: 1165",
+    rating: "Max Rating: 1209 (Pupil)",
     icon: <SiCodeforces />,
     color: "text-blue-400",
     link: "https://codeforces.com/profile/ashishs07",
@@ -102,7 +102,7 @@ const CodingProfiles = () => {
           </h3>
 
           <p className="text-gray-400 mt-4 leading-8">
-            Passionate about solving Data Structures & Algorithms problems
+            Solved 600+ Data Structures & Algorithms problems
             and regularly participating in programming contests on
             LeetCode, CodeChef, and Codeforces.
           </p>
