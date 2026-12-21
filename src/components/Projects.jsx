@@ -5,9 +5,9 @@ const projects = [
   {
     title: "Learnova – AI Learning Management System",
     description: "Full-stack learning platform with an AI tutor, instructor course publishing, student enrollment and progress tracking. Includes 9 courses, 108 lesson checkpoints and 216 practice questions with server-side grading.",
-    tech: ["React", "Node.js", "Express", "Netlify Functions", "Netlify Blobs"],
+    tech: ["React", "Node.js", "Express"],
     github: "https://github.com/ashish-s23/ai-learning-management-system",
-    demo: null,
+    demo: "https://learnova-ai-lms.netlify.app/#notes",
   },
   {
     title: "Finance Tracker",
