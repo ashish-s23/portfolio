@@ -22,13 +22,11 @@ const Hero = () => {
 </h1>
 
 <h2 className="text-3xl text-gray-300 mt-4">
-  Frontend Developer | React Developer | Competitive Programmer
+  MERN Stack Developer | Software Engineering Enthusiast
 </h2>
 
 <p className="mt-6 text-gray-400 max-w-xl">
-Passionate Computer Science student at ABES Engineering College with experience
-building React applications and solving Data Structures & Algorithms problems.
-I enjoy creating modern, responsive, and user-friendly web applications.
+Computer Science undergraduate at ABES Engineering College. I build full-stack applications with React, Node.js and Express, and enjoy solving DSA problems.
 </p>
 
         <div className="flex gap-4 mt-8">
