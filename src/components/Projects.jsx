@@ -22,9 +22,7 @@ const Projects = () => {
     <section id="projects" className="bg-slate-900 py-24 text-white">
       <div className="max-w-7xl mx-auto px-6">
 
-        <h2 className="text-5xl font-bold text-center text-cyan-400 mb-16">
-          Projects
-        </h2>
+        <p className="section-kicker">Selected work / 01–02</p><h2 className="section-heading mb-10">Featured Projects</h2>
 
         <div className="grid md:grid-cols-2 gap-8">
 
@@ -32,9 +30,9 @@ const Projects = () => {
             <motion.div
               key={index}
               whileHover={{ y: -10 }}
-              className="bg-slate-800 rounded-2xl p-8 border border-slate-700 hover:border-cyan-400 duration-300 shadow-lg"
+              className="portfolio-panel p-6 sm:p-8 flex flex-col"
             >
-              <h3 className="text-2xl font-bold mb-4">
+              <div className="rounded-xl bg-slate-950 border border-slate-700 p-5 mb-6"><p className="text-xs tracking-widest text-cyan-300 mb-4">{index === 0 ? "EDTECH / FULL STACK" : "FINTECH / FULL STACK"}</p><div className="grid grid-cols-3 gap-2">{(index === 0 ? [["9","Courses"],["108","Checkpoints"],["216","Questions"]] : [["↗","Income"],["↘","Expenses"],["≋","Analytics"]]).map(([value,label])=><div key={label} className="rounded-lg bg-slate-800 p-3"><p className="text-xl font-bold text-cyan-300">{value}</p><p className="text-xs text-slate-400 mt-1">{label}</p></div>)}</div></div><h3 className="text-2xl font-bold mb-4">
                 {project.title}
               </h3>
 
@@ -46,14 +44,14 @@ const Projects = () => {
                 {project.tech.map((tech) => (
                   <span
                     key={tech}
-                    className="bg-cyan-500 text-black px-3 py-1 rounded-full text-sm font-medium"
+                    className="border border-slate-600 text-slate-200 px-3 py-1 rounded-lg text-sm"
                   >
                     {tech}
                   </span>
                 ))}
               </div>
 
-              <div className="flex gap-4 mt-8">
+              <div className="flex flex-wrap gap-4 mt-auto pt-8">
                 {project.github && <a
                   href={project.github}
                   target="_blank"
@@ -71,7 +69,7 @@ const Projects = () => {
                   className="flex items-center gap-2 border border-cyan-400 px-4 py-2 rounded-lg hover:bg-cyan-500 hover:text-black"
                 >
                   <FaExternalLinkAlt />
-                  Live
+                  Live Demo
                 </a>}
               </div>
             </motion.div>
