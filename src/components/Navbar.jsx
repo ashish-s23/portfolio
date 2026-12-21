@@ -13,6 +13,7 @@ const Navbar = () => {
   "Coding",
   "Achievements",
   "Education",
+  "Resume",
   "Contact",
 ];
 
