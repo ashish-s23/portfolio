@@ -22,6 +22,7 @@ function Resume() {
 }
 
 function App() {
+  if (new URLSearchParams(window.location.search).get("view") === "resume") return <><div className="max-w-6xl mx-auto px-6 pt-6"><a href="/" className="text-cyan-300">← Back to portfolio</a></div><Resume /></>;
   return (
     <>
       <Navbar />
@@ -32,7 +33,6 @@ function App() {
       <CodingProfiles />
       <Achievements />
       <Education />
-      <Resume />
       <Contact />
       <Footer />
     </>
