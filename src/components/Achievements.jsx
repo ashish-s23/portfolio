@@ -1,31 +1,3 @@
-const achievements = [
-  "600+ competitive programming problems solved",
-  "3rd Position among 145+ teams - ACPC Coding Contest 2025",
-  "CodeChef Rating - 1504",
-  "LeetCode Rating - 1657",
-  "Codeforces Rating - 1209 (Pupil)",
-  "Global Rank 475 - CodeChef Starters 164",
-];
-
-const Achievements = () => {
-  return (
-    <section id="achievements" className="py-20 bg-slate-900 text-white">
-      <h2 className="text-4xl font-bold text-center text-cyan-400 mb-10">
-        Achievements
-      </h2>
-
-      <div className="max-w-4xl mx-auto grid gap-6">
-        {achievements.map((item, index) => (
-          <div
-            key={index}
-            className="bg-slate-800 rounded-xl p-6"
-          >
-            {item}
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-};
-
-export default Achievements;
+import { Trophy, Award, Code } from "lucide-react";
+const items=[{icon:Trophy,value:"3rd",title:"ACPC Coding Contest 2025",detail:"Placed among 145+ teams at ABES Engineering College."},{icon:Award,value:"#475",title:"CodeChef Starters 164",detail:"Global contest rank."},{icon:Code,value:"600+",title:"Competitive programming",detail:"Problems solved across coding platforms."}];
+export default function Achievements(){return <section id="achievements" className="py-24 bg-slate-900 text-white"><div className="max-w-6xl mx-auto px-6"><p className="section-kicker">Milestones / Recognition</p><h2 className="section-heading">Achievements</h2><div className="grid md:grid-cols-3 gap-5 mt-10">{items.map((item,i)=><article key={item.title} className="portfolio-panel p-7"><div className="flex items-center justify-between"><item.icon className="text-cyan-300" size={28}/><span className="text-xs text-slate-400">0{i+1}</span></div><p className="text-5xl font-bold text-cyan-300 mt-8">{item.value}</p><h3 className="text-lg font-semibold mt-4">{item.title}</h3><p className="text-slate-400 text-sm leading-6 mt-2">{item.detail}</p></article>)}</div></div></section>}
