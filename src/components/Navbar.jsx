@@ -7,6 +7,7 @@ const Navbar = () => {
   const links = [
   "Home",
   "About",
+  "Experience",
   "Skills",
   "Projects",
   "Coding",
@@ -22,7 +23,7 @@ const Navbar = () => {
           Ashish<span className="text-white">.</span>
         </h1>
 
-        <ul className="hidden md:flex gap-8 text-gray-300">
+        <ul className="hidden lg:flex gap-5 text-gray-300">
           {links.map((link) => (
             <li key={link}>
               <a
@@ -36,7 +37,7 @@ const Navbar = () => {
         </ul>
 
         <button
-          className="md:hidden"
+          className="lg:hidden"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <X /> : <Menu />}
@@ -44,7 +45,7 @@ const Navbar = () => {
       </div>
 
       {menuOpen && (
-        <div className="md:hidden bg-slate-800 px-6 pb-4">
+        <div className="lg:hidden bg-slate-800 px-6 pb-4">
           {links.map((link) => (
             <a
               key={link}
