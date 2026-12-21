@@ -17,13 +17,13 @@ const Navbar = () => {
 ];
 
   return (
-    <nav className="fixed top-0 left-0 w-full bg-slate-900/90 backdrop-blur-lg z-50 shadow-lg">
+    <nav className="fixed top-0 left-0 w-full bg-slate-950/85 backdrop-blur-xl z-50 border-b border-slate-800">
       <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
         <h1 className="text-2xl font-bold text-cyan-400">
           Ashish<span className="text-white">.</span>
         </h1>
 
-        <ul className="hidden lg:flex gap-5 text-gray-300">
+        <ul className="hidden lg:flex gap-5 text-sm text-gray-300">
           {links.map((link) => (
             <li key={link}>
               <a
@@ -37,7 +37,9 @@ const Navbar = () => {
         </ul>
 
         <button
-          className="lg:hidden"
+          aria-label={menuOpen ? "Close navigation" : "Open navigation"}
+          aria-expanded={menuOpen}
+          className="lg:hidden text-white"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <X /> : <Menu />}
