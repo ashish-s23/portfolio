@@ -28,7 +28,9 @@ const Navbar = () => {
           {links.map((link) => (
             <li key={link}>
               <a
-                href={`#${link.toLowerCase()}`}
+                href={link === "Resume" ? "/?view=resume" : `#${link.toLowerCase()}`}
+                target={link === "Resume" ? "_blank" : undefined}
+                rel={link === "Resume" ? "noopener noreferrer" : undefined}
                 className="hover:text-cyan-400 duration-300"
               >
                 {link}
@@ -52,7 +54,9 @@ const Navbar = () => {
           {links.map((link) => (
             <a
               key={link}
-              href={`#${link.toLowerCase()}`}
+              href={link === "Resume" ? "/?view=resume" : `#${link.toLowerCase()}`}
+                target={link === "Resume" ? "_blank" : undefined}
+                rel={link === "Resume" ? "noopener noreferrer" : undefined}
               className="block py-3 text-white hover:text-cyan-400"
               onClick={() => setMenuOpen(false)}
             >
