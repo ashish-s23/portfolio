@@ -1,84 +1,32 @@
-import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { motion } from "framer-motion";
 
-const Hero = () => {
+export default function Hero() {
   return (
-    <section
-      id="home"
-      className="min-h-screen flex flex-col md:flex-row items-center justify-center bg-slate-950 text-white px-8"
-    >
-      <motion.div
-        className="flex-1"
-        initial={{ opacity: 0, x: -80 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 1 }}
-      >
-       <h3 className="text-cyan-400 text-xl mb-3">
-  Hello, I'm
-</h3>
-
-<h1 className="text-6xl font-bold">
-  Ashish Kumar Singh
-</h1>
-
-<h2 className="text-3xl text-gray-300 mt-4">
-  MERN Stack Developer | Software Engineering Enthusiast
-</h2>
-
-<p className="mt-6 text-gray-400 max-w-xl">
-Computer Science undergraduate at ABES Engineering College. I build full-stack applications with React, Node.js and Express, and enjoy solving DSA problems.
-</p>
-
-        <div className="flex gap-4 mt-8">
-          <a
-            href="#projects"
-            className="bg-cyan-500 px-6 py-3 rounded-lg hover:bg-cyan-600"
-          >
-            View Projects
-          </a>
-
-          {/* <a
-            href="/resume.pdf"
-            className="border border-cyan-500 px-6 py-3 rounded-lg hover:bg-cyan-500"
-          >
-            Resume
-          </a> */}
+    <section id="home" className="hero-shell text-white px-6 pt-32 pb-20">
+      <div className="max-w-6xl mx-auto grid md:grid-cols-[1.3fr_1fr] items-center gap-12">
+        <motion.div initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{duration:.6}}>
+          <p className="text-cyan-300 uppercase tracking-[.2em] text-xs font-semibold mb-5">Computer Science · Full-stack development</p>
+          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Ashish Kumar <span className="text-cyan-300">Singh.</span></h1>
+          <h2 className="text-xl sm:text-2xl text-slate-200 mt-5">MERN Stack Developer & Problem Solver</h2>
+          <p className="mt-5 text-slate-400 leading-8 max-w-xl">Computer Science undergraduate at ABES Engineering College. I build responsive, full-stack applications with React, Node.js and Express, and enjoy solving challenging DSA problems.</p>
+          <div className="flex flex-wrap gap-3 mt-8">
+            <a href="#projects" className="bg-cyan-300 text-slate-950 font-semibold px-6 py-3 rounded-xl hover:bg-cyan-200">Explore my work ↗</a>
+            <a href="#contact" className="border border-slate-600 px-6 py-3 rounded-xl hover:border-cyan-300">Get in touch</a>
+          </div>
+          <div className="flex gap-5 mt-7 text-2xl text-slate-300">
+            <a href="https://github.com/ashish-s23" aria-label="GitHub"><FaGithub /></a>
+            <a href="https://www.linkedin.com/in/ashishk-singh/" aria-label="LinkedIn"><FaLinkedin /></a>
+          </div>
+        </motion.div>
+        <div className="max-w-sm w-full mx-auto rounded-[2rem] p-3 border border-slate-700 bg-slate-900/70 shadow-2xl">
+          <img src="/profile.jpeg" alt="Ashish Kumar Singh" className="w-full aspect-square object-cover rounded-[1.5rem]" />
+          <div className="px-4 py-4"><p className="font-semibold">Building useful digital experiences</p><p className="text-sm text-slate-400 mt-1">React · JavaScript · C++</p></div>
         </div>
-
-        <div className="flex gap-6 mt-8 text-3xl">
-          <FaGithub className="cursor-pointer hover:text-cyan-400" />
-          <FaLinkedin className="cursor-pointer hover:text-cyan-400" />
-          {/* <FaInstagram className="cursor-pointer hover:text-cyan-400" /> */}
-        </div>
-      </motion.div>
-
-      <motion.div
-  className="flex-1 flex justify-center mt-12 md:mt-0"
-  initial={{ opacity: 0, x: 80 }}
-  animate={{ opacity: 1, x: 0 }}
-  transition={{ duration: 0.8 }}
->
-  <div className="relative">
-
-    {/* Background Glow */}
-    <div className="absolute -inset-4 rounded-full bg-gradient-to-r from-purple-600 via-pink-500 to-orange-400 blur-2xl opacity-40 animate-pulse"></div>
-
-    {/* Rotating Border */}
-    <div className="absolute -inset-2 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 animate-spin [animation-duration:8s]"></div>
-
-    {/* Image */}
-    <div className="relative rounded-full p-2 bg-slate-900">
-      <img
-        src="/profile.jpeg"
-        alt="Profile"
-        className="w-80 h-80 object-cover rounded-full border-4 border-slate-900"
-      />
-    </div>
-
-  </div>
-</motion.div>
+      </div>
+      <div className="max-w-6xl mx-auto grid grid-cols-3 gap-3 mt-14">
+        {[["600+","Problems solved"],["3rd","ACPC 2025 rank"],["2","Featured projects"]].map(([value,label])=><div key={label} className="border border-slate-700 rounded-2xl p-4 sm:p-6 bg-slate-900/70"><p className="text-2xl sm:text-4xl font-bold text-cyan-300">{value}</p><p className="text-xs sm:text-sm text-slate-400 mt-2">{label}</p></div>)}
+      </div>
     </section>
   );
-};
-
-export default Hero;
+}
