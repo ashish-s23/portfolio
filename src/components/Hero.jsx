@@ -13,7 +13,7 @@ export default function Hero() {
           <div className="flex flex-wrap gap-3 mt-8">
             <a href="#projects" className="bg-cyan-300 text-slate-950 font-semibold px-6 py-3 rounded-xl hover:bg-cyan-200">Explore my work ↗</a>
             <a href="#contact" className="border border-slate-600 px-6 py-3 rounded-xl hover:border-cyan-300">Get in touch</a>
-            <a href="#resume" className="border border-cyan-300 text-cyan-300 px-6 py-3 rounded-xl hover:bg-slate-800">View Resume</a>
+            <a href="/?view=resume" target="_blank" rel="noopener noreferrer" className="border border-cyan-300 text-cyan-300 px-6 py-3 rounded-xl hover:bg-slate-800">View Resume</a>
           </div>
           <div className="flex gap-5 mt-7 text-2xl text-slate-300">
             <a href="https://github.com/ashish-s23" aria-label="GitHub"><FaGithub /></a>
