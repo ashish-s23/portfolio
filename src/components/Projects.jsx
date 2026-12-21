@@ -3,28 +3,17 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const projects = [
   {
+    title: "Learnova – AI Learning Management System",
+    description: "Full-stack learning platform with an AI tutor, instructor course publishing, student enrollment and progress tracking. Includes 9 courses, 108 lesson checkpoints and 216 practice questions with server-side grading.",
+    tech: ["React", "Node.js", "Express", "Netlify Functions", "Netlify Blobs"],
+    github: "https://github.com/ashish-s23/ai-learning-management-system",
+    demo: null,
+  },
+  {
     title: "Finance Tracker",
-    description:
-      "A personal finance management application built using React, Firebase, Firestore, and Tailwind CSS. It helps users manage income and expenses with real-time updates.",
-    tech: ["React", "Firebase", "Tailwind CSS", "Firestore"],
-    github: "https://github.com/ashish-s23",
+    description: "Personal finance dashboard with Firebase Authentication, user-scoped Firestore records, real-time transaction management and interactive spending analytics.",
+    tech: ["React", "Firebase", "Firestore", "Tailwind CSS", "Recharts"],
     demo: "https://ashish23-finance-tracker.netlify.app/",
-  },
-  {
-    title: "Quiz Application",
-    description:
-      "A React-based quiz application with multiple-choice questions, timer, score calculation, and result generation.",
-    tech: ["React", "JavaScript", "CSS"],
-    github: "https://github.com/ashish-s23/ReactJS-Project/tree/main/Quiz-App",
-    demo: "https://reactjs-project-quizapp.netlify.app/",
-  },
-  {
-    title: "Campus Location Finder",
-    description:
-      "A web application that helps students locate classrooms, labs, departments, and other campus facilities.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/ashish-s23",
-    demo: "https://campuslocationfinder.netlify.app/",
   },
 ];
 
@@ -37,7 +26,7 @@ const Projects = () => {
           Projects
         </h2>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 gap-8">
 
           {projects.map((project, index) => (
             <motion.div
@@ -65,7 +54,7 @@ const Projects = () => {
               </div>
 
               <div className="flex gap-4 mt-8">
-                <a
+                {project.github && <a
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -73,9 +62,9 @@ const Projects = () => {
                 >
                   <FaGithub />
                   GitHub
-                </a>
+                </a>}
 
-                <a
+                {project.demo && <a
                   href={project.demo}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -83,7 +72,7 @@ const Projects = () => {
                 >
                   <FaExternalLinkAlt />
                   Live
-                </a>
+                </a>}
               </div>
             </motion.div>
           ))}
