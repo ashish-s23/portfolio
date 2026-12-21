@@ -19,7 +19,7 @@ import {
 } from "react-icons/si";
 
 const skills = [
-  ...["Python", "REST APIs", "Recharts", "Netlify", "Netlify Functions", "Netlify Blobs", "VS Code", "DSA", "OOP", "DBMS", "Operating Systems"].map(name => ({ icon: <FaDatabase />, name })),
+  ...["Python", "REST APIs", "Recharts", "VS Code", "DSA", "OOP", "DBMS", "Operating Systems"].map(name => ({ icon: <FaDatabase />, name })),
   { icon: <SiCplusplus />, name: "C++" },
   { icon: <FaHtml5 />, name: "HTML5" },
   { icon: <FaCss3Alt />, name: "CSS3" },
