@@ -1,10 +1,12 @@
 @import "tailwindcss";
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  font-family: "Poppins", sans-serif;
-}
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+body { margin:0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background:#080e1a; color:#e2e8f0; }
+.hero-shell { background: radial-gradient(ellipse at 85% 15%, #16404a55, transparent 50%), radial-gradient(ellipse at 10% 70%, #17255466, transparent 55%), #080e1a; }
+.section-kicker { color:#67e8f9; font-size:.75rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; margin-bottom:.7rem; }
+.section-heading { font-size:clamp(2rem,5vw,3rem); font-weight:700; letter-spacing:-.04em; color:#f8fafc; }
+.portfolio-panel { background:linear-gradient(145deg,#142033,#0f172a); border:1px solid #334155; border-radius:1.25rem; transition:border-color .2s,transform .2s; }
+.portfolio-panel:hover { border-color:#67e8f9; transform:translateY(-3px); }
+a:focus-visible, button:focus-visible { outline:2px solid #67e8f9; outline-offset:4px; }
+::selection { background:#67e8f9; color:#0f172a; }
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.portfolio-panel{transition:none}.portfolio-panel:hover{transform:none}}
