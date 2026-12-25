@@ -11,9 +11,10 @@ export default function About() {
           <h2 id="about-title" className="section-heading text-center">About Me</h2>
           <div className="mt-10 space-y-5 text-base leading-7 text-slate-300">
             <p>
-              I’m a final-year computer science student at <strong>ABES Engineering College</strong>.
-              I like working on both sides of a web app, from the React components people see
-              to the Express routes that handle their data.
+              I'm studying Computer Science and Engineering at ABES Engineering College.
+              I built HireNova AI so candidates can turn a PDF resume into a profile and
+              find relevant jobs. In Learnova, I built an AI tutor that answers questions
+              using the lesson a student is reading.
             </p>
             <Achievements />
           </div>
