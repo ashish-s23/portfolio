@@ -21,21 +21,21 @@ const About = () => {
           <h3 className="text-xl font-semibold">Web Development Intern — InAmigos Foundation</h3>
           <p className="text-gray-400 mt-2">July 2026</p>
           <article className="mt-6 rounded-xl border border-slate-700 bg-slate-950/60 p-5">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <h4 className="text-lg font-semibold">Donation Management</h4>
-              <a
-                href="https://github.com/ashish-s23/Donation-Management"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm font-medium text-cyan-300 hover:underline"
-              >
-                View on GitHub ↗
-              </a>
-            </div>
+            <h4 className="text-lg font-semibold">PawCare – Animal Welfare Donation Management System</h4>
             <p className="mt-2 leading-7 text-slate-300">
-              I built a React dashboard where donors can sign in, record contributions to foundation projects and review their donation history and total contributions.
+              I built a dashboard where donors can record contributions to animal rescue and care projects, review their donation history and see how much they’ve given.
             </p>
             <p className="mt-3 text-sm text-cyan-200">React · Firebase Authentication · Cloud Firestore</p>
+            <div className="mt-5 flex flex-wrap gap-3 text-sm font-medium">
+              <a href="https://pawcare-donation.netlify.app/" target="_blank" rel="noopener noreferrer"
+                className="rounded-lg bg-cyan-300 px-4 py-3 text-slate-950 hover:bg-cyan-200">
+                Live Demo ↗
+              </a>
+              <a href="https://github.com/ashish-s23/Donation-Management" target="_blank" rel="noopener noreferrer"
+                className="rounded-lg border border-cyan-300 px-4 py-3 text-cyan-300 hover:bg-slate-800">
+                GitHub ↗
+              </a>
+            </div>
           </article>
           <ul className="list-disc pl-5 mt-4 space-y-2 text-gray-300">
             <li>Built a multi-section website using an AI-based website generation platform.</li>
