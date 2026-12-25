@@ -2,7 +2,7 @@ export const resumeProjects = [
   {
     title: "HireNova AI",
     category: "Recruitment / MERN stack",
-    image: "/hirenova.webp",
+    highlights: [["PDF", "Autofill"], ["Job", "Matching"], ["JWT", "Access"]],
     description: "Candidates upload a PDF resume to fill in their experience, skills and links. HireNova ranks openings by matching resume keywords to job requirements. Recruiters can publish jobs and review applications.",
     tech: ["MongoDB", "Express.js", "React", "Node.js", "Mongoose", "JWT", "Multer"],
     github: "https://github.com/ashish-s23/hirenova-ai",
@@ -15,8 +15,8 @@ export const resumeProjects = [
   {
     title: "Learnova – AI Learning Management System",
     category: "Education / Full stack",
-    image: "/learnova.webp",
-    description: "Students can ask an AI tutor about their lessons and get feedback on 216 practice questions across 9 courses and 108 checkpoints. Instructors publish courses and track progress.",
+    highlights: [["9", "Courses"], ["108", "Checkpoints"], ["216", "Questions"]],
+    description: "Instructors publish courses and track student progress. Students can ask an AI tutor about the current lesson, work through examples and get immediate feedback on quizzes.",
     tech: ["React", "Node.js", "Express.js"],
     github: "https://github.com/ashish-s23/ai-learning-management-system",
     demo: "https://learnova-ai-lms.netlify.app/#notes",
@@ -32,7 +32,7 @@ export const projects = [
   {
     title: "Finance Tracker",
     category: "Personal finance / React",
-    image: "/finance.webp",
+    highlights: [["↗", "Income"], ["↘", "Expenses"], ["₹", "Balance"]],
     description: "Users can log income and expenses, review transactions and see where their money goes in a spending chart. Firestore keeps each signed-in user’s dashboard updated in real time.",
     tech: ["React", "Firebase Auth", "Firestore", "Tailwind CSS", "Recharts"],
     github: "https://github.com/ashish-s23/finance-tracker",
