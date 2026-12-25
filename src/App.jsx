@@ -12,7 +12,7 @@ import Footer from "./components/Footer";
 import { resumeProjects } from "./projects";
 
 function Resume() {
- return <section id="resume" className="py-24 bg-slate-950 text-white"><div className="max-w-6xl mx-auto px-6"><p className="section-kicker">Professional profile</p><div className="flex flex-wrap items-center justify-between gap-4"><button onClick={()=>window.print()} className="bg-cyan-300 text-slate-950 font-semibold rounded-xl px-5 py-3">Download Resume (PDF)</button><h2 className="section-heading">Resume</h2></div><article id="resume-document" className="mt-8 bg-white text-slate-900 rounded-xl p-6 sm:p-10 text-sm leading-6 max-w-4xl mx-auto shadow-xl">
+ return <section id="resume" className="py-24 bg-slate-950 text-white"><div className="max-w-6xl mx-auto px-6"><p className="section-kicker">Professional profile</p><div className="flex flex-wrap items-center justify-between gap-4"><button onClick={()=>window.print()} className="bg-[#ff8779] text-slate-950 font-semibold rounded-xl px-5 py-3">Download Resume (PDF)</button><h2 className="section-heading">Resume</h2></div><article id="resume-document" className="mt-8 bg-white text-slate-900 rounded-xl p-6 sm:p-10 text-sm leading-6 max-w-4xl mx-auto shadow-xl">
  <h1 className="resume-name text-3xl font-bold">Ashish Kumar Singh</h1><p>MERN Stack Developer | Computer Science Undergraduate</p><p><a href="https://github.com/ashish-s23">GitHub</a> · <a href="https://linkedin.com/in/ashishk-singh">LinkedIn</a> · <a href="https://ashishks-portfolio.netlify.app/">Portfolio</a></p>
  <h2>Professional Summary</h2><p>Computer Science undergraduate at ABES Engineering College. I built HireNova AI to help candidates find jobs using their resumes and Learnova to help students practice course material. I also reviewed website usability during a web development internship at InAmigos Foundation.</p>
  <h2>Education</h2><p><strong>ABES Engineering College, Ghaziabad — B.Tech, Computer Science & Engineering</strong> | 2023–2027 | AKTU | CGPA: 7.4</p>
@@ -30,14 +30,14 @@ function Resume() {
 }
 
 function App() {
-  if (new URLSearchParams(window.location.search).get("view") === "resume") return <><div className="max-w-6xl mx-auto px-6 pt-6"><a href="/" className="text-cyan-300">← Back to portfolio</a></div><Resume /></>;
+  if (new URLSearchParams(window.location.search).get("view") === "resume") return <><div className="max-w-6xl mx-auto px-6 pt-6"><a href="/" className="text-[#ff8779]">← Back to portfolio</a></div><Resume /></>;
   return (
     <>
       <Navbar />
       <Hero />
       <About />
-      <Skills />
       <Projects />
+      <Skills />
       <CodingProfiles />
       <Achievements />
       <Education />

@@ -1,34 +1,27 @@
-import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { motion } from "framer-motion";
-import { projects } from "../projects";
-
-export default function Hero() {
-  return (
-    <section id="home" className="hero-shell text-white px-6 pt-32 pb-20">
-      <div className="max-w-6xl mx-auto grid md:grid-cols-[1.3fr_1fr] items-center gap-12">
-        <motion.div initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{duration:.6}}>
-          <p className="text-cyan-300 uppercase tracking-[.2em] text-xs font-semibold mb-5">Computer Science · Full-stack development</p>
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Ashish Kumar <span className="text-cyan-300">Singh.</span></h1>
-          <h2 className="text-xl sm:text-2xl text-slate-200 mt-5">MERN Stack Developer & Problem Solver</h2>
-          <p className="mt-5 text-slate-400 leading-8 max-w-xl">I build full-stack applications with MongoDB, Express, React and Node.js. My latest project, HireNova AI, matches candidates with jobs using their resumes.</p>
-          <div className="flex flex-wrap gap-3 mt-8">
-            <a href="#projects" className="bg-cyan-300 text-slate-950 font-semibold px-6 py-3 rounded-xl hover:bg-cyan-200">Explore my work ↗</a>
-            <a href="#contact" className="border border-slate-600 px-6 py-3 rounded-xl hover:border-cyan-300">Get in touch</a>
-            <a href="/?view=resume" target="_blank" rel="noopener noreferrer" className="border border-cyan-300 text-cyan-300 px-6 py-3 rounded-xl hover:bg-slate-800">View Resume</a>
-          </div>
-          <div className="flex gap-5 mt-7 text-2xl text-slate-300">
-            <a href="https://github.com/ashish-s23" aria-label="GitHub"><FaGithub /></a>
-            <a href="https://www.linkedin.com/in/ashishk-singh/" aria-label="LinkedIn"><FaLinkedin /></a>
-          </div>
-        </motion.div>
-        <div className="max-w-sm w-full mx-auto rounded-[2rem] p-3 border border-slate-700 bg-slate-900/70 shadow-2xl">
-          <img src="/profile.jpeg" alt="Ashish Kumar Singh" className="w-full aspect-square object-cover rounded-[1.5rem]" />
-          <div className="px-4 py-4"><p className="font-semibold">ABES Engineering College</p><p className="text-sm text-slate-400 mt-1">Computer Science &amp; Engineering · 2027</p></div>
+export default function Hero(){
+  return <>
+    <section className="wrap intro">
+      <div className="hello">
+        <p>Hello<span>.</span></p>
+        <p className="byline">I’m Ashish</p>
+        <h1>Software Developer</h1>
+        <div className="actions">
+          <a className="cta" href="#contact">Got a project?</a>
+          <a className="cta outline-btn" href="/?view=resume" target="_blank" rel="noreferrer">My resume</a>
         </div>
       </div>
-      <div className="max-w-6xl mx-auto grid grid-cols-3 gap-3 mt-14">
-        {[["600+","Problems solved"],["3rd","ACPC 2025 rank"],[projects.length,"Featured projects"]].map(([value,label])=><div key={label} className="border border-slate-700 rounded-2xl p-4 sm:p-6 bg-slate-900/70"><p className="text-2xl sm:text-4xl font-bold text-cyan-300">{value}</p><p className="text-xs sm:text-sm text-slate-400 mt-2">{label}</p></div>)}
+      <div className="portrait">
+        <span aria-hidden="true">&lt;</span><span aria-hidden="true">&gt;</span>
+        <svg viewBox="0 0 350 465" role="img" aria-label="Ashish Kumar Singh" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="portrait-mask">
+              <path d="M62 465 L62 441 Q51 430 48 410 Q27 353 28 282 L31 245 Q34 218 54 211 L84 196 L91 161 L121 149 L115 135 Q101 138 102 107 L104 106 Q89 57 125 37 Q152 17 186 40 Q221 55 208 95 Q217 128 201 129 L197 146 L218 154 L232 164 L236 187 Q292 194 302 219 Q314 238 316 271 L321 317 Q326 368 315 389 Q306 402 275 400 L274 409 L290 465 Z"/>
+            </clipPath>
+          </defs>
+          <image href="/profile.jpeg" x="-165" y="-300" width="660" height="990" preserveAspectRatio="none" clipPath="url(#portrait-mask)"/>
+        </svg>
       </div>
     </section>
-  );
+    <div className="techstrip"><div className="wrap">{["HTML5","CSS","JavaScript","Node.js","React","Git","GitHub"].map(t=><span key={t}>{t}</span>)}</div></div>
+  </>
 }

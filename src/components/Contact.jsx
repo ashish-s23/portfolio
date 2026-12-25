@@ -1,3 +1,26 @@
-import { Mail, Phone, MapPin } from "lucide-react";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
-export default function Contact(){return <section id="contact" className="py-24 bg-slate-900 text-white"><div className="max-w-6xl mx-auto px-6"><p className="section-kicker">Get in touch</p><div className="portfolio-panel p-7 sm:p-12 grid lg:grid-cols-2 gap-10 mt-5"><div><h2 className="section-heading">Let's build something meaningful.</h2><p className="text-slate-400 leading-8 mt-5">Open to software engineering opportunities, internships and development collaborations.</p><div className="flex flex-wrap gap-3 mt-8"><a href="https://github.com/ashish-s23" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 border border-slate-600 rounded-xl px-4 py-3"><FaGithub/> GitHub ↗</a><a href="https://linkedin.com/in/ashishk-singh" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 border border-slate-600 rounded-xl px-4 py-3"><FaLinkedin/> LinkedIn ↗</a></div></div><div className="space-y-4"><div className="bg-slate-950/60 border border-slate-700 rounded-xl p-5"><Mail className="text-cyan-300 mb-3"/><p className="text-sm text-slate-400">Email</p><a className="block break-all mt-1 hover:text-cyan-300" href="mailto:ashishsingh1371984@gmail.com">ashishsingh1371984@gmail.com</a></div><div className="bg-slate-950/60 border border-slate-700 rounded-xl p-5"><Phone className="text-cyan-300 mb-3"/><p className="text-sm text-slate-400">Phone</p><a href="tel:+919305041031" className="hover:text-cyan-300">+91 9305041031</a></div><div className="bg-slate-950/60 border border-slate-700 rounded-xl p-5"><MapPin className="text-cyan-300 mb-3"/><p className="text-sm text-slate-400">Location</p><p>Ghaziabad, Uttar Pradesh, India</p></div><a href="mailto:ashishsingh1371984@gmail.com" className="block text-center bg-cyan-300 text-slate-950 font-semibold rounded-xl py-4 hover:bg-cyan-200">Send an email ↗</a></div></div></div></section>}
+const email = "ashishsingh1371984@gmail.com";
+
+function compose(event) {
+  event.preventDefault();
+  const data = new FormData(event.currentTarget);
+  const body = [data.get("message"), "", data.get("name"), data.get("email")].join("\n");
+  window.location.href = "mailto:"+email+"?subject=Portfolio%20inquiry&body="+encodeURIComponent(body);
+}
+
+export default function Contact(){
+  return <section id="contact" className="wrap duo contact">
+    <div>
+      <p className="byline">Contact</p>
+      <h2>Have a project?<br/>Let’s talk!</h2>
+      <a href={"mailto:"+email}>{email}</a>
+      <a href="tel:+919305041031">+91 9305041031</a>
+      <p>Ghaziabad, Uttar Pradesh, India</p>
+    </div>
+    <form onSubmit={compose}>
+      <label>Name<input name="name" autoComplete="name" required maxLength={80}/></label>
+      <label>Email<input name="email" type="email" autoComplete="email" required/></label>
+      <label>Message<textarea name="message" rows={3} required maxLength={1200}/></label>
+      <button className="cta">Open email draft ↗</button>
+    </form>
+  </section>
+}

@@ -1,6 +1,7 @@
 export const resumeProjects = [
   {
     title: "HireNova AI",
+    image: "/hirenova.webp",
     category: "Recruitment / MERN stack",
     highlights: [["PDF", "Autofill"], ["Job", "Matching"], ["JWT", "Access"]],
     description: "Candidates upload a PDF resume to fill in their experience, skills and links. HireNova ranks openings by matching resume keywords to job requirements. Recruiters can publish jobs and review applications.",
@@ -14,6 +15,7 @@ export const resumeProjects = [
   },
   {
     title: "Learnova – AI Learning Management System",
+    image: "/learnova.webp",
     category: "Education / Full stack",
     highlights: [["9", "Courses"], ["108", "Checkpoints"], ["216", "Questions"]],
     description: "Instructors publish courses and track student progress. Students can ask an AI tutor about the current lesson, work through examples and get immediate feedback on quizzes.",
@@ -31,6 +33,7 @@ export const projects = [
   ...resumeProjects,
   {
     title: "Finance Tracker",
+    image: "/finance.webp",
     category: "Personal finance / React",
     highlights: [["↗", "Income"], ["↘", "Expenses"], ["₹", "Balance"]],
     description: "Users can log income and expenses, review transactions and see where their money goes in a spending chart. Firestore keeps each signed-in user’s dashboard updated in real time.",
