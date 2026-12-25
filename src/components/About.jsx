@@ -9,7 +9,7 @@ export default function About() {
       <section id="about" aria-labelledby="about-title" className="bg-[#0f172a] py-24 text-white">
         <div className="max-w-6xl mx-auto px-6">
           <h2 id="about-title" className="section-heading text-center">About Me</h2>
-          <div className="mt-10 space-y-5 text-base leading-7 text-slate-300">
+          <div className="mt-10 space-y-5 text-lg leading-8 text-slate-300">
             <p>
               I'm studying Computer Science and Engineering at ABES Engineering College.
               I built HireNova AI so candidates can turn a PDF resume into a profile and

@@ -2,7 +2,7 @@ import { ChevronDown } from "lucide-react";
 
 export default function Education() {
   return (
-    <details id="education" open>
+    <details id="education">
       <summary>Education <ChevronDown size={22} aria-hidden="true" /></summary>
       <div>
         <h3>B.Tech in Computer Science and Engineering</h3>
