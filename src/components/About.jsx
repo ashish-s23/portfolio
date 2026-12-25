@@ -1,21 +1,25 @@
-const About = () => {
+import CodingProfiles from "./CodingProfiles";
+import Education from "./Education";
+import "./About.css";
+
+export default function About() {
   return (
-    <section
-      id="about"
-      className="py-20 bg-slate-900 text-white px-8"
-    >
-      <div className="max-w-5xl mx-auto">
-
-        <h2 className="text-4xl text-center font-bold text-cyan-400 mb-10">
-          About Me
-        </h2>
-
-        <p className="text-lg leading-9 text-gray-300">
-          I'm studying Computer Science and Engineering at ABES Engineering College. I built HireNova AI so candidates can turn a PDF resume into a profile and find relevant jobs. In Learnova, I built an AI tutor that answers questions using the lesson a student is reading.
-        </p>
-        <p className="mt-4 text-lg leading-9 text-gray-300">
-          Outside web development, I practice algorithms in C++. I've solved 600+ coding problems and placed third among 145+ teams in the 2025 ACPC Coding Contest.
-        </p>
+    <section id="about" aria-label="About me" className="profile-story">
+      <div className="story-wrap">
+        <div className="story-copy">
+          <p>
+            I’m a final-year computer science student at <strong>ABES Engineering College</strong>.
+            I like working on both sides of a web app, from the React components people see
+            to the Express routes that handle their data.
+          </p>
+          <p>
+            I use C++ for competitive programming, especially for problems involving graphs,
+            trees and dynamic programming. I’ve solved over 600 problems and placed <strong>third
+            among 145+ teams</strong> in my college’s 2025 ACPC coding contest.
+          </p>
+        </div>
+        <CodingProfiles />
+        <Education />
         <div id="experience" className="mt-12 scroll-mt-24 bg-slate-800 rounded-2xl p-8">
           <h2 className="text-3xl font-bold text-cyan-400 mb-4">Experience</h2>
           <h3 className="text-xl font-semibold">Web Development Intern — InAmigos Foundation</h3>
@@ -47,6 +51,4 @@ const About = () => {
       </div>
     </section>
   );
-};
-
-export default About;
+}

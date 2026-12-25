@@ -1,3 +1,16 @@
-import { GraduationCap } from "lucide-react";
-const education=[{degree:"B.Tech in Computer Science & Engineering",institute:"ABES Engineering College, Ghaziabad",year:"2023 – 2027",detail:"AKTU · CGPA: 7.4"},{degree:"Secondary (CBSE)",institute:"Dr. Savita Memorial Global Academy",year:"2020",detail:"Class X"}];
-export default function Education(){return <section id="education" className="py-24 bg-slate-950 text-white"><div className="max-w-6xl mx-auto px-6"><p className="section-kicker">Academic journey</p><h2 className="section-heading">Education</h2><div className="mt-10 ml-3 border-l border-slate-700 pl-7 space-y-6">{education.map(item=><article key={item.degree} className="relative portfolio-panel p-6 sm:p-8"><span className="absolute -left-[37px] top-8 w-4 h-4 rounded-full bg-cyan-300 ring-4 ring-slate-950"/><div className="flex flex-wrap items-center justify-between gap-3"><GraduationCap className="text-cyan-300" size={28}/><span className="text-sm text-cyan-300 border border-slate-700 rounded-full px-3 py-1">{item.year}</span></div><h3 className="text-xl font-semibold mt-4">{item.degree}</h3><p className="text-slate-300 mt-2">{item.institute}</p><p className="text-sm text-slate-400 mt-3">{item.detail}</p></article>)}</div></div></section>}
+import { ChevronDown } from "lucide-react";
+
+export default function Education() {
+  return (
+    <details id="education" open>
+      <summary>Education <ChevronDown size={22} aria-hidden="true" /></summary>
+      <div>
+        <h3>B.Tech in Computer Science and Engineering</h3>
+        <p>ABES Engineering College, Ghaziabad · 2023–2027 (expected)</p>
+        <p>AKTU · CGPA 7.4</p>
+        <h3>Class X (CBSE) · 2020</h3>
+        <p>Dr. Savita Memorial Global Academy</p>
+      </div>
+    </details>
+  );
+}

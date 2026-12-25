@@ -7,12 +7,12 @@ const Navbar = () => {
   const links = [
   "Home",
   "About",
+  "Coding",
+  "Education",
   "Experience",
   "Skills",
   "Projects",
-  "Coding",
   "Achievements",
-  "Education",
   "Resume",
   "Contact",
 ];

@@ -1,0 +1,46 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("/dmsans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jersey 10";
+  src: url("/jersey.woff2") format("woff2");
+  font-display: swap;
+}
+.profile-story {
+  --gold: #ffdb68;
+  background: #090d25;
+  border-top: 1px solid #1a1f3a;
+  padding: clamp(32px,5vw,72px) 0;
+  color: #f9faff;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+.story-wrap {width: min(940px, 86%); margin-inline: auto}
+.story-copy, #education > div {color:#bdc6e1; font-size:clamp(1.06rem,2vw,1.375rem); line-height:1.7}
+.story-copy p+p {margin-top:1.15em}
+.story-copy strong, #education h3 {color:#fafbff; font-weight:700}
+#coding {margin: 46px 0 40px}
+#ratings-title {font:600 .875rem/1.5 ui-monospace, monospace; letter-spacing:.09em; text-transform:uppercase; color:#b4bfda}
+.rating-list {margin-top:20px; display:grid; grid-template-columns:repeat(3,1fr); max-width:650px}
+.rating-list a {width:fit-content}
+.rating-list span {display:flex; align-items:center; gap:.48em; font-size:clamp(.9rem,1.85vw,1.25rem); font-weight:500}
+.rating-list svg {width:1em;height:1em}
+.rating-list svg:last-child {width:.9em}
+.rating-list a:hover span, .rating-list strong, #education summary {color:var(--gold)}
+.rating-list strong {display:block; margin-top:8px; font:400 clamp(2.6rem,5vw,3.5rem)/1 "Jersey 10",monospace}
+#education {border-block:1px solid #303650}
+#education summary {list-style:none; display:flex; align-items:center; justify-content:space-between; font-size:clamp(1.18rem,2vw,1.4rem); font-weight:700; cursor:pointer; padding:21px 0}
+#education summary::-webkit-details-marker {display:none}
+#education[open] svg {transform:rotate(180deg)}
+#education > div {padding:12px 0 30px; font-size:clamp(1rem,1.85vw,1.25rem)}
+#education h3:not(:first-child) {margin-top:14px}
+@media(max-width:600px) {
+  .story-wrap {width:90%}
+  .rating-list {display:flex; justify-content:space-between; gap:6px}
+  .rating-list span {font-size:clamp(.76rem,3.45vw,1rem);gap:.28em}
+  .rating-list svg:last-child {display:none}
+  #coding {margin:32px 0 26px}
+  #experience {padding:18px}
+}
