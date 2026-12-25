@@ -5,7 +5,7 @@ import { projects } from "../projects";
 
 const Projects = () => {
   return (
-    <section id="projects" className="bg-slate-900 py-24 text-white">
+    <section id="projects" className="bg-slate-950 py-24 text-white">
       <div className="max-w-7xl mx-auto px-6">
 
         <p className="section-kicker">Selected work / 01–{String(projects.length).padStart(2, "0")}</p><h2 className="section-heading mb-10">Featured Projects</h2>
@@ -33,7 +33,7 @@ const Projects = () => {
                 {project.title}
               </h3>
 
-              <p className="text-gray-400 leading-7">
+              <p className="text-slate-300 leading-7">
                 {project.description}
               </p>
 
