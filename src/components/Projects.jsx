@@ -18,17 +18,13 @@ const Projects = () => {
               whileHover={{ y: -10 }}
               className="portfolio-panel p-5 sm:p-6 flex flex-col md:max-xl:last:col-span-2 md:max-xl:last:justify-self-center md:max-xl:last:w-[calc(50%_-_0.75rem)]"
             >
-              <div className="rounded-xl bg-slate-950 border border-slate-700 p-3 sm:p-5 mb-6">
-                <p className="uppercase text-xs tracking-widest text-cyan-300 mb-4">{project.category}</p>
-                <div className="grid grid-cols-3 gap-2">
-                  {project.highlights.map(([value, label]) => (
-                    <div key={label} className="rounded-lg bg-slate-800 px-1 py-3 text-center">
-                      <p className="text-xl font-bold text-cyan-300">{value}</p>
-                      <p className="text-xs text-slate-300 mt-1 [overflow-wrap:anywhere]">{label}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
+              <a href={project.demo} target="_blank" rel="noopener noreferrer"
+                className="group -mx-5 -mt-5 sm:-mx-6 sm:-mt-6 mb-5 block overflow-hidden rounded-t-[1.2rem] border-b border-slate-700">
+                <img src={project.image} alt={"Open " + project.title + " live demo"}
+                  loading="lazy" decoding="async" width="960" height="604"
+                  className="aspect-[1.59] w-full object-cover object-top motion-safe:transition-transform motion-safe:duration-300 group-hover:scale-[1.03]" />
+              </a>
+              <p className="uppercase text-xs tracking-widest text-cyan-300 mb-2">{project.category}</p>
               <h3 className="text-2xl font-bold mb-4">
                 {project.title}
               </h3>
