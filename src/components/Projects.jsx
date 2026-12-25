@@ -8,15 +8,15 @@ const Projects = () => {
     <section id="projects" className="bg-slate-900 py-24 text-white">
       <div className="max-w-7xl mx-auto px-6">
 
-        <p className="section-kicker">Selected work / 01–02</p><h2 className="section-heading mb-10">Featured Projects</h2>
+        <p className="section-kicker">Selected work / 01–{String(projects.length).padStart(2, "0")}</p><h2 className="section-heading mb-10">Featured Projects</h2>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
 
           {projects.map((project) => (
             <motion.div
               key={project.title}
               whileHover={{ y: -10 }}
-              className="portfolio-panel p-6 sm:p-8 flex flex-col"
+              className="portfolio-panel p-5 sm:p-6 flex flex-col md:max-xl:last:col-span-2 md:max-xl:last:justify-self-center md:max-xl:last:w-[calc(50%_-_0.75rem)]"
             >
               <div className="rounded-xl bg-slate-950 border border-slate-700 p-3 sm:p-5 mb-6">
                 <p className="uppercase text-xs tracking-widest text-cyan-300 mb-4">{project.category}</p>

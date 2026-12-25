@@ -1,4 +1,4 @@
-export const projects = [
+export const resumeProjects = [
   {
     title: "HireNova AI",
     category: "Recruitment / MERN stack",
@@ -24,5 +24,18 @@ export const projects = [
       "Built course publishing, enrollment and progress tracking for instructors and students using React, Node.js and Express.",
       "Integrated a lesson-based AI tutor and server-side quiz grading across 9 courses, 108 checkpoints and 216 questions.",
     ],
+  },
+];
+
+export const projects = [
+  ...resumeProjects,
+  {
+    title: "Finance Tracker",
+    category: "Personal finance / React",
+    highlights: [["↗", "Income"], ["↘", "Expenses"], ["₹", "Balance"]],
+    description: "Users can log income and expenses, review transactions and see where their money goes in a spending chart. Firestore keeps each signed-in user’s dashboard updated in real time.",
+    tech: ["React", "Firebase Auth", "Firestore", "Tailwind CSS", "Recharts"],
+    github: "https://github.com/ashish-s23/finance-tracker",
+    demo: "https://ashish23-finance-tracker.netlify.app/",
   },
 ];

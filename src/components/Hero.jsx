@@ -1,5 +1,6 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { motion } from "framer-motion";
+import { projects } from "../projects";
 
 export default function Hero() {
   return (
@@ -26,7 +27,7 @@ export default function Hero() {
         </div>
       </div>
       <div className="max-w-6xl mx-auto grid grid-cols-3 gap-3 mt-14">
-        {[["600+","Problems solved"],["3rd","ACPC 2025 rank"],["2","Featured projects"]].map(([value,label])=><div key={label} className="border border-slate-700 rounded-2xl p-4 sm:p-6 bg-slate-900/70"><p className="text-2xl sm:text-4xl font-bold text-cyan-300">{value}</p><p className="text-xs sm:text-sm text-slate-400 mt-2">{label}</p></div>)}
+        {[["600+","Problems solved"],["3rd","ACPC 2025 rank"],[projects.length,"Featured projects"]].map(([value,label])=><div key={label} className="border border-slate-700 rounded-2xl p-4 sm:p-6 bg-slate-900/70"><p className="text-2xl sm:text-4xl font-bold text-cyan-300">{value}</p><p className="text-xs sm:text-sm text-slate-400 mt-2">{label}</p></div>)}
       </div>
     </section>
   );

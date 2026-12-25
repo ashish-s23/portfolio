@@ -9,7 +9,7 @@ import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
-import { projects } from "./projects";
+import { resumeProjects } from "./projects";
 
 function Resume() {
  return <section id="resume" className="py-24 bg-slate-950 text-white"><div className="max-w-6xl mx-auto px-6"><p className="section-kicker">Professional profile</p><div className="flex flex-wrap items-center justify-between gap-4"><button onClick={()=>window.print()} className="bg-cyan-300 text-slate-950 font-semibold rounded-xl px-5 py-3">Download Resume (PDF)</button><h2 className="section-heading">Resume</h2></div><article id="resume-document" className="mt-8 bg-white text-slate-900 rounded-xl p-6 sm:p-10 text-sm leading-6 max-w-4xl mx-auto shadow-xl">
@@ -19,7 +19,7 @@ function Resume() {
  <h2>Technical Skills</h2><p>JavaScript, C++, React, HTML, CSS, Tailwind CSS, Node.js, Express, REST APIs, MongoDB, Mongoose, JWT, Multer, Postman, Firebase Authentication, Firestore, Recharts, Git, GitHub, DSA, OOP, DBMS, Operating Systems.</p>
  <h2>Experience</h2><p><strong>Web Development Intern — InAmigos Foundation</strong> | July 2026</p><ul><li>Built a multi-section website using an AI-based website generation platform.</li><li>Audited website design, navigation and content; created a personal profile website.</li></ul>
  <h2>Projects</h2>
- {projects.map(project => (
+ {resumeProjects.map(project => (
    <div key={project.title}>
      <p><strong>{project.title}</strong> · <a href={project.github} target="_blank" rel="noopener noreferrer">GitHub</a> · <a href={project.demo} target="_blank" rel="noopener noreferrer">Live Demo</a></p>
      <ul>{project.bullets.map(bullet => <li key={bullet}>{bullet}</li>)}</ul>
