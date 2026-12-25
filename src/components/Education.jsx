@@ -8,7 +8,7 @@ export default function Education() {
         <h3>B.Tech in Computer Science and Engineering</h3>
         <p>ABES Engineering College, Ghaziabad · 2023–2027 (expected)</p>
         <p>AKTU · CGPA 7.4</p>
-        <h3>Class X (CBSE) · 2022</h3>
+        <h3>Class XII (CBSE) · 2022 <span aria-hidden="true"> / </span> Class X (CBSE) · 2020</h3>
         <p>Dr. Savita Memorial Global Academy</p>
       </div>
     </details>
