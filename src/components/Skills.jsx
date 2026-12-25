@@ -1,8 +1,8 @@
 const groups = [
   ["01", "Frontend", ["React.js","JavaScript (ES6+)","HTML5","CSS3","Tailwind CSS","Recharts","Responsive Design"]],
-  ["02", "Backend & Database", ["Node.js","Express.js","REST APIs","MongoDB","Firebase Authentication","Firestore"]],
-  ["03", "Programming Languages", ["JavaScript","C++","Python"]],
-  ["04", "Core CS & Tools", ["DSA","OOP","DBMS","Operating Systems","Git","GitHub","VS Code"]],
+  ["02", "Backend & Database", ["Node.js","Express.js","REST APIs","MongoDB","Mongoose","JWT","Multer","Firebase Authentication","Firestore"]],
+  ["03", "Programming Languages", ["JavaScript","C++"]],
+  ["04", "Core CS & Tools", ["DSA","OOP","DBMS","Operating Systems","Git","GitHub","VS Code","Postman"]],
 ];
 export default function Skills() {
   return <section id="skills" className="py-24 text-white bg-slate-950"><div className="max-w-6xl mx-auto px-6">

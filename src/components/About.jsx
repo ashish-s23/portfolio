@@ -11,7 +11,10 @@ const About = () => {
         </h2>
 
         <p className="text-lg leading-9 text-gray-300">
-          I'm pursuing B.Tech in Computer Science at ABES Engineering College. I build React interfaces, REST APIs with Node.js and Express, and applications using MongoDB and Firebase. My projects include Learnova and Finance Tracker. I have solved 600+ competitive programming problems and secured third place among 145+ teams in ACPC 2025.
+          I'm studying Computer Science and Engineering at ABES Engineering College. I built HireNova AI so candidates can turn a PDF resume into a profile and find relevant jobs. In Learnova, I built an AI tutor that answers questions using the lesson a student is reading.
+        </p>
+        <p className="mt-4 text-lg leading-9 text-gray-300">
+          Outside web development, I practice algorithms in C++. I've solved 600+ coding problems and placed third among 145+ teams in the 2025 ACPC Coding Contest.
         </p>
         <div id="experience" className="mt-12 scroll-mt-24 bg-slate-800 rounded-2xl p-8">
           <h2 className="text-3xl font-bold text-cyan-400 mb-4">Experience</h2>

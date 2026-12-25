@@ -9,7 +9,7 @@ export default function Hero() {
           <p className="text-cyan-300 uppercase tracking-[.2em] text-xs font-semibold mb-5">Computer Science · Full-stack development</p>
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Ashish Kumar <span className="text-cyan-300">Singh.</span></h1>
           <h2 className="text-xl sm:text-2xl text-slate-200 mt-5">MERN Stack Developer & Problem Solver</h2>
-          <p className="mt-5 text-slate-400 leading-8 max-w-xl">Computer Science undergraduate at ABES Engineering College. I build responsive, full-stack applications with React, Node.js and Express, and enjoy solving challenging DSA problems.</p>
+          <p className="mt-5 text-slate-400 leading-8 max-w-xl">I build full-stack applications with MongoDB, Express, React and Node.js. My latest project, HireNova AI, matches candidates with jobs using their resumes.</p>
           <div className="flex flex-wrap gap-3 mt-8">
             <a href="#projects" className="bg-cyan-300 text-slate-950 font-semibold px-6 py-3 rounded-xl hover:bg-cyan-200">Explore my work ↗</a>
             <a href="#contact" className="border border-slate-600 px-6 py-3 rounded-xl hover:border-cyan-300">Get in touch</a>
@@ -22,7 +22,7 @@ export default function Hero() {
         </motion.div>
         <div className="max-w-sm w-full mx-auto rounded-[2rem] p-3 border border-slate-700 bg-slate-900/70 shadow-2xl">
           <img src="/profile.jpeg" alt="Ashish Kumar Singh" className="w-full aspect-square object-cover rounded-[1.5rem]" />
-          <div className="px-4 py-4"><p className="font-semibold">Building useful digital experiences</p><p className="text-sm text-slate-400 mt-1">React · JavaScript · C++</p></div>
+          <div className="px-4 py-4"><p className="font-semibold">ABES Engineering College</p><p className="text-sm text-slate-400 mt-1">Computer Science &amp; Engineering · 2027</p></div>
         </div>
       </div>
       <div className="max-w-6xl mx-auto grid grid-cols-3 gap-3 mt-14">
