@@ -1,3 +1,4 @@
+import Achievements from "./Achievements";
 import CodingProfiles from "./CodingProfiles";
 import Education from "./Education";
 import "./About.css";
@@ -12,11 +13,7 @@ export default function About() {
             I like working on both sides of a web app, from the React components people see
             to the Express routes that handle their data.
           </p>
-          <p>
-            I use C++ for competitive programming, especially for problems involving graphs,
-            trees and dynamic programming. I’ve solved over 600 problems and placed <strong>third
-            among 145+ teams</strong> in my college’s 2025 ACPC coding contest.
-          </p>
+          <Achievements />
         </div>
         <CodingProfiles />
         <Education />

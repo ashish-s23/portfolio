@@ -1,7 +1,7 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 export default function Footer() {
-  const links = [["About","#about"],["Skills","#skills"],["Projects","#projects"],["Coding","#coding"],["Contact","#contact"]];
+  const links = [["About","#about"],["Skills","#skills"],["Projects","#projects"],["Experience","#experience"],["Contact","#contact"]];
   return (
     <footer className="bg-slate-950 text-slate-300 border-t border-slate-800">
       <div className="max-w-6xl mx-auto px-6 py-12">
